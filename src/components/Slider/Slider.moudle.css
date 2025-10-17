@@ -1,0 +1,123 @@
+.hero-swiper {
+  position: relative;
+  width: 100%;
+  height: 700px;
+  overflow: hidden;
+}
+
+.app-swiper-slide {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.slide-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 2s ease;
+}
+
+.app-swiper-slide:hover .slide-image {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  top: 30%;
+  left: 0;
+  width: 50%;
+  color: #000;
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(60px);
+}
+
+/* أنيميشن الظهور */
+.animate-overlay {
+  animation: slideUp 1s ease forwards;
+}
+@keyframes slideUp {
+  /* 0% {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  } */
+  0% {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.overlay h1 {
+  font-size: 70px;
+  color: var(--color-warning);
+}
+
+.overlay p {
+  color: #565a5a;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.overlay .buttons button {
+  font-size: 18px;
+  padding: 12px 45px;
+}
+
+.slider-dots {
+  position: absolute;
+  left: 10%;
+  bottom: 20%;
+  display: flex;
+  gap: 10px;
+}
+.slider-dots button {
+  background-color: #fff;
+  border: 1px solid #ffc107;
+  padding: 10px;
+  border-radius: 50%;
+}
+.slider-dots button.active {
+  background: var(--color-warning) !important;
+}
+
+@media (max-width: 576px) {
+  .hero-swiper {
+    height: 350px;
+  }
+  .overlay {
+    width: 55%;
+    top: 8%;
+  }
+  .overlay h1 {
+    font-size: 33px;
+  }
+  .overlay p {
+    display: none;
+  }
+  .overlay .buttons {
+    flex-direction: column;
+  }
+  .overlay .buttons button {
+    font-size: 12px;
+    padding: 10px;
+  }
+  .slider-dots{
+    left: 5%;
+    bottom: 8px;
+  }
+}
+

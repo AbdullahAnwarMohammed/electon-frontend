@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap");
+
+* {
+  font-family: "Noto Kufi Arabic", sans-serif !important;
+}
+:root {
+  --bg-main-color: #003f63;
+  --color-white: #fff;
+  --color-warning: #ffc107;
+  --primary-font-color: #512ec3;
+}
+
+a {
+  text-decoration: none !important;
+  color: #fff !important;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}

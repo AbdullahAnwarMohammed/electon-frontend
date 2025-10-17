@@ -1,0 +1,215 @@
+
+/* Header */
+.header {
+  background-color: var(--bg-main-color);
+  color: var(--color-white);
+  padding: 10px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.header .top-header {
+  padding: 5px 0;
+}
+.header .top-header .app-top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .top-header .left {
+  display: flex;
+  gap: 10px;
+}
+.header .top-header .left small:first-child {
+  font-weight: bold;
+}
+.header .top-header .right {
+  display: flex;
+  gap: 20px;
+}
+.header .top-header .right > div {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  cursor: pointer;
+}
+.header .top-header .right > div {
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: all 0.5s ease-in-out;
+}
+.header .top-header .right > div:hover {
+  padding: 10px 40px;
+}
+.header .top-header .right > div:first-child {
+  background-color: #0a4a6e;
+}
+.header .top-header .right > div:last-child {
+  background-color: var(--color-white);
+  color: #0a4a6e;
+}
+/* Bottom Header */
+.header .bottom-header {
+  border-top: 1px dotted #0b496c;
+  padding: 10px 0;
+}
+.header .bottom-header .app-bottom-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.header .bottom-header .app-bottom-header .logo {
+  width: 20%;
+}
+.header .bottom-header .app-bottom-header .logo img {
+  width: 130px;
+}
+.header .bottom-header .app-bottom-header .search {
+  width: 45%;
+  position: relative;
+}
+.header .bottom-header .app-bottom-header .search button {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 80px;
+  border-radius: 0;
+}
+.header .bottom-header .app-bottom-header .search input {
+  text-align: left;
+  border-radius: 0;
+}
+.header .bottom-header .app-bottom-header .search input,
+.header .bottom-header .app-bottom-header .search button {
+  padding: 15px 5px;
+}
+
+.header .bottom-header .app-bottom-header .icons {
+  width: 35%;
+  display: flex;
+  justify-content: end;
+  gap: 5px;
+}
+.header .bottom-header .app-bottom-header .icons a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 17px;
+  transition: all 0.3s ease-in-out;
+}
+.header .bottom-header .app-bottom-header .icons a:hover {
+  color: var(--color-warning) !important;
+}
+
+/* public */
+
+.show-in-mobile {
+  display: none;
+}
+ .dropdown-menu-mobile-content,.dropdown-menu-mobile{
+    display: none;
+ }
+/* --------------------- Responsive --------------------- */
+/* الموبايلات */
+@media (max-width: 576px) {
+  .header .top-header .app-top-header {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+  }
+  .header .top-header .app-top-header .left {
+    font-size: 13px;
+  }
+  .header .top-header .app-top-header .right {
+    width: 100%;
+  }
+  .header .top-header .app-top-header .right > div {
+    width: 100%;
+    justify-content: center;
+  }
+  .header .bottom-header {
+    padding: 0;
+  }
+  .header .bottom-header .app-bottom-header .logo {
+    width: 50%;
+  }
+  .header .bottom-header .app-bottom-header .search {
+    display: none;
+  }
+
+  .header .bottom-header .app-bottom-header .logo img {
+    width: 110px;
+  }
+
+  .cart-in-mobile {
+    width: 50%;
+    text-align: left;
+    font-size: 30px;
+  }
+  .cart-in-mobile a {
+    position: relative !important;
+  }
+  .cart-in-mobile a span {
+    position: absolute !important;
+    top: 8px;
+    right: -10px;
+    font-size: 12px;
+  }
+  .hide-in-mobile {
+    display: none !important;
+  }
+
+  .show-in-mobile {
+    display: block !important;
+  }
+
+  .dropdown-menu-mobile {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: var(--color-white);
+    color: var(--bg-main-color);
+    padding: 6px 13px;
+    z-index: 9999999999;
+  }
+   .dropdown-menu-mobile.active {
+    background-color: var(--bg-main-color);
+    color: #fff;
+   }
+  .dropdown-menu-mobile-content {
+    display: block;
+    position: fixed;
+    left: -70%;
+    background-color: #fff;
+    top: 0;
+    width: 70%;
+    transition: all .5s ease-in-out ;
+    height: 100vh;
+  }
+  .dropdown-menu-mobile-content.active {
+    left: 0;
+    z-index: 1;
+  }
+}
+
+/* التابلت */
+@media (min-width: 577px) and (max-width: 768px) {
+  body {
+    background-color: lightgreen;
+  }
+}
+
+/* اللابتوب */
+@media (min-width: 769px) and (max-width: 1200px) {
+  body {
+    background-color: lightyellow;
+  }
+}
+
+/* الشاشات الكبيرة */
+@media (min-width: 1201px) {
+  body {
+    background-color: lightgray;
+  }
+}

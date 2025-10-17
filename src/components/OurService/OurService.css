@@ -1,0 +1,50 @@
+.section-our-services .app-our-service {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 80px 0;
+}
+.section-our-services .app-our-service .item {
+  text-align: center;
+}
+.section-our-services .app-our-service .item .image {
+  width: 60px;
+  height: 60px;
+  margin: 20px auto;
+  position: relative;
+}
+.section-our-services .app-our-service .item .image img {
+  width: 100%;
+  transition: all 0.5s ease-in-out;
+  cursor: pointer;
+}
+.section-our-services .app-our-service .item .image img:hover {
+  transform: rotate(360deg);
+}
+.section-our-services .app-our-service .item .image::after {
+  content: "";
+  position: absolute;
+  background-color: #f5e70e;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  right: -20px;
+  top: -7px;
+  z-index: -1;
+}
+.section-our-services .app-our-service .item p {
+  color: #6e6e6e;
+  font-weight: bold;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+@media (max-width: 576px) {
+  .section-our-services .app-our-service {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .section-our-services .app-our-service .item p {
+    font-size: 12px;
+  }
+}

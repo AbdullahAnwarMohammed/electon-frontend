@@ -1,0 +1,44 @@
+.section-reviews header h6 {
+  color: #512ec3;
+  font-weight: bold;
+}
+.section-reviews header h1 {
+  font-weight: bold;
+}
+.section-reviews .reviws {
+  margin: 80px 0;
+}
+.section-reviews .reviws img {
+  width: 100px;
+  border-radius: 50%;
+  padding: 10px;
+  border: 1px solid #eee;
+  box-shadow: 10px 10px 5px -8px rgba(0, 0, 0, 0.07);
+  -webkit-box-shadow: 10px 10px 5px -8px rgba(0, 0, 0, 0.07);
+  -moz-box-shadow: 10px 10px 5px -8px rgba(0, 0, 0, 0.07);
+}
+.section-reviews .reviws p {
+  font-size: 12px;
+}
+
+.section-reviews .reviws .stars span {
+  font-size: 25px !important;
+}
+
+.section-reviews .swiper-button-next,
+.section-reviews .swiper-button-prev {
+  color: #fff;
+  background-color: #512ec3;
+  border-radius: 50%;
+}
+.section-reviews .swiper-button-next svg,
+.section-reviews .swiper-button-prev svg {
+  width: 10px;
+}
+.section-reviews .information {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 15px;
+}
